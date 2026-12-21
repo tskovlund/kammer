@@ -26,7 +26,7 @@ jobs:
       fail-fast: false
       matrix:
         language: [javascript-typescript, actions]
-    uses: tskovlund/.github/.github/workflows/codeql.yml@30056226a3c801c8bcafd2721fdc07726ba8543d # main
+    uses: tskovlund/.github/.github/workflows/codeql.yml@01a842b8996bcf6462b38628e56366dcbac2710d # main
     with:
       language: ${{ matrix.language }}
     permissions:
